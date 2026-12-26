@@ -4,6 +4,8 @@
 
 The caller joins Mara Vale on a storm-night watch. Her apprentice Ada is missing, the lighthouse is dark, and the relief boat Wren is approaching. Read the logbook, listen to an iron bell, and inspect a deliberately shuttered lens. Decide whether to guide both home, rescue Ada while delaying the boat, or risk the old north bearing.
 
+**Publication update:** This candidate was uploaded to a public repository after its local audit. The release manifest records the original snapshot; this README was updated afterward. Live phone integration remains unverified.
+
 This is a working local prototype with a phone integration, not a submitted or live-tested entry. No account changes, credentials, calls, deployment, public repository, or demo recording were made. See [verification](docs/VERIFICATION.md) for exact test results and limits.
 
 This folder is a fresh **local release candidate** from the current Lantern source. See [RELEASE-NOTES.md](RELEASE-NOTES.md) for its audit, exact included files and independent offline verification. The old snapshot, raw logs and stale architecture/demo files are excluded. **The live phone integration remains unverified, including the provisional playback-event adapter.**
