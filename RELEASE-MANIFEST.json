@@ -1,0 +1,333 @@
+{
+  "formatVersion": 1,
+  "project": "The Ninth Bell",
+  "candidate": "release-candidate-the-ninth-bell",
+  "status": "Offline-tested local release candidate; live integration unverified; not published.",
+  "hashAlgorithm": "SHA-256",
+  "manifestFile": "RELEASE-MANIFEST.json",
+  "manifestExcludedFromOwnHashes": true,
+  "totalFileCountIncludingManifest": 35,
+  "hashedPayloadFileCount": 34,
+  "byteIdenticalSourceFiles": 28,
+  "candidateOnlyDocumentationChanges": [
+    "README.md",
+    "docs/COMPATIBILITY.md",
+    "docs/VERIFICATION.md",
+    "docs/verification.json"
+  ],
+  "audit": {
+    "currentSourceTextFilesScanned": 36,
+    "actualCredentialsFound": false,
+    "userSpecificPersonalDataFound": false,
+    "machineSpecificPathsFoundInCurrentText": false,
+    "knownFixtureMatches": "Only explicit test placeholders and public protocol vectors; values not reproduced in the audit report.",
+    "finderMetadata": "Excluded; binary not fully decoded.",
+    "externalAssetsBundled": false
+  },
+  "exclusions": [
+    ".git/",
+    ".DS_Store",
+    "actual .env files and non-example variants",
+    "secrets",
+    "logs and docs/test-output.txt",
+    "recordings",
+    "dependencies and caches",
+    "release-the-ninth-bell/",
+    "docs/ARCHITECTURE.svg",
+    "docs/DEMO-SHOT-LIST.md",
+    "docs/DEMO-NARRATION.md"
+  ],
+  "verification": {
+    "report": "docs/verification.json",
+    "tests": {
+      "command": "node --test --test-reporter=tap --test-concurrency=1 test/compatibility.test.mjs test/llm.test.mjs test/server.test.mjs test/session.test.mjs test/story.test.mjs test/twilio.test.mjs test/websocket.test.mjs",
+      "exitCode": 0,
+      "tests": 80,
+      "suites": 0,
+      "pass": 80,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0,
+      "duration_ms": 1030.090417
+    },
+    "syntax": {
+      "command": "node scripts/check.mjs",
+      "exitCode": 0,
+      "output": "Syntax OK: 19 JavaScript files. Runtime dependencies: 0.\n"
+    },
+    "credentialsPassedToTests": false,
+    "rawLogsRetained": false,
+    "realProviderRequestsOrCalls": false
+  },
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 819,
+      "sha256": "bd8cda34aeabe42b0d91568a89dfbd661601785e0207af107b16cc3afb3ca08d",
+      "sourceRelativePath": ".env.example",
+      "sourceSha256": "bd8cda34aeabe42b0d91568a89dfbd661601785e0207af107b16cc3afb3ca08d",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 78,
+      "sha256": "25cd6c6466b642c31894817bebfdd679bdd1b0b8527e54b896b3e64eaab1f4b7",
+      "sourceRelativePath": ".gitignore",
+      "sourceSha256": "25cd6c6466b642c31894817bebfdd679bdd1b0b8527e54b896b3e64eaab1f4b7",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1077,
+      "sha256": "dcc2943ddddf5269bfcfc4fd6df6c587cad39909f6dbd5a7beff627e802d7920",
+      "sourceRelativePath": "LICENSE",
+      "sourceSha256": "dcc2943ddddf5269bfcfc4fd6df6c587cad39909f6dbd5a7beff627e802d7920",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "README.md",
+      "bytes": 10433,
+      "sha256": "6fc67ab645f884f03ab30d2d29495a0a43839af95bc4c5e0596345354c21620a",
+      "sourceRelativePath": "README.md",
+      "sourceSha256": "d98f99e5f3198230be3edb14ea3eb2fecd630087aaa61382bea920d57f32bd4e",
+      "byteIdenticalToSource": false
+    },
+    {
+      "path": "RELEASE-CONTENTS.txt",
+      "bytes": 732,
+      "sha256": "6841088e4cd8d6c0c23a261558702be812b1b48b032f583bf0200f28904dc27d",
+      "generatedForCandidate": true
+    },
+    {
+      "path": "RELEASE-NOTES.md",
+      "bytes": 3831,
+      "sha256": "b0c75e818eb4293b8f301040e1398eae9cb0010f58ec33f10ef64960928f5295",
+      "generatedForCandidate": true
+    },
+    {
+      "path": "docs/COMPATIBILITY.md",
+      "bytes": 6787,
+      "sha256": "8ea3c5e7e16cc176fe03b2aebf00ec13eaf1c2d89e21c06d317f782dfbee018f",
+      "sourceRelativePath": "docs/COMPATIBILITY.md",
+      "sourceSha256": "8410ebc597b56739f539844dd4a9f074415380e68a38892b1650b55a789cfac3",
+      "byteIdenticalToSource": false
+    },
+    {
+      "path": "docs/HANDOFF.md",
+      "bytes": 5708,
+      "sha256": "8a1ee1a49eebe5fbad0c47edbcd74492e720a1b5a6b699f9c497cf21e4c82441",
+      "sourceRelativePath": "docs/HANDOFF.md",
+      "sourceSha256": "8a1ee1a49eebe5fbad0c47edbcd74492e720a1b5a6b699f9c497cf21e4c82441",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "docs/PRIVACY.md",
+      "bytes": 3070,
+      "sha256": "7bb40f50c6f5ba4f75f3e621a1c272a6917924b2170c2413f905f746baad7c88",
+      "sourceRelativePath": "docs/PRIVACY.md",
+      "sourceSha256": "7bb40f50c6f5ba4f75f3e621a1c272a6917924b2170c2413f905f746baad7c88",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "docs/PROTOCOL.md",
+      "bytes": 4430,
+      "sha256": "dffa9d18a51ec53808f9af2dbef9227cfda1036e2809d89c58baad410a5dbd9b",
+      "sourceRelativePath": "docs/PROTOCOL.md",
+      "sourceSha256": "dffa9d18a51ec53808f9af2dbef9227cfda1036e2809d89c58baad410a5dbd9b",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "docs/VERIFICATION.md",
+      "bytes": 2308,
+      "sha256": "874b8584d694b776321eb12ad283078ff76666e0f3e15cb00e95d537d7c64a09",
+      "sourceRelativePath": "docs/VERIFICATION.md",
+      "sourceSha256": "1585739aee0357ea288d63f2c9c2d8f8a94983c8a9714342124353e5e24f4a33",
+      "byteIdenticalToSource": false
+    },
+    {
+      "path": "docs/verification.json",
+      "bytes": 978,
+      "sha256": "08c30d8454578d2dd1fbdbdd5ed50c3b14276ae8d422e86d66632414e1ce4a1b",
+      "sourceRelativePath": "docs/verification.json",
+      "sourceSha256": "858c9c29017df4a2cfedc284a24249b345ca14aea795982f3c61e6738cb32aec",
+      "byteIdenticalToSource": false
+    },
+    {
+      "path": "package.json",
+      "bytes": 531,
+      "sha256": "d0d2008f4909640f25744de9e5829681a183ddf78705346d6109ad8d80c042fd",
+      "sourceRelativePath": "package.json",
+      "sourceSha256": "d0d2008f4909640f25744de9e5829681a183ddf78705346d6109ad8d80c042fd",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "public/app.js",
+      "bytes": 6115,
+      "sha256": "c624c8dd58f47a6baed2e265dafd4f3b42b6b0cac70b54c5ebf5a42158e775fa",
+      "sourceRelativePath": "public/app.js",
+      "sourceSha256": "c624c8dd58f47a6baed2e265dafd4f3b42b6b0cac70b54c5ebf5a42158e775fa",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "public/index.html",
+      "bytes": 4286,
+      "sha256": "d0e9922db75784ed1c21eb38d747281b03cdb203d9ab3a4d4767cf440c939abc",
+      "sourceRelativePath": "public/index.html",
+      "sourceSha256": "d0e9922db75784ed1c21eb38d747281b03cdb203d9ab3a4d4767cf440c939abc",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "public/style.css",
+      "bytes": 6383,
+      "sha256": "e076a61020d0d66a0661d4d536c16be03c5a1bb34ef0e402b7ae8bb71069a2ae",
+      "sourceRelativePath": "public/style.css",
+      "sourceSha256": "e076a61020d0d66a0661d4d536c16be03c5a1bb34ef0e402b7ae8bb71069a2ae",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "scripts/check.mjs",
+      "bytes": 933,
+      "sha256": "3792a80c42fd073b3c044f841e4bfc50472095a0b17eb851a108b6776e3b09b2",
+      "sourceRelativePath": "scripts/check.mjs",
+      "sourceSha256": "3792a80c42fd073b3c044f841e4bfc50472095a0b17eb851a108b6776e3b09b2",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "scripts/rehearse.mjs",
+      "bytes": 891,
+      "sha256": "8ec8b47959074d659d18374a68d9c65d487774806f67d7798ca1e103ffb3ff46",
+      "sourceRelativePath": "scripts/rehearse.mjs",
+      "sourceSha256": "8ec8b47959074d659d18374a68d9c65d487774806f67d7798ca1e103ffb3ff46",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "scripts/verify.mjs",
+      "bytes": 1771,
+      "sha256": "8165976dbf374379a7eede3f0f88619d6e4a67a4744911654382ae95e6bbc847",
+      "sourceRelativePath": "scripts/verify.mjs",
+      "sourceSha256": "8165976dbf374379a7eede3f0f88619d6e4a67a4744911654382ae95e6bbc847",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "src/config.mjs",
+      "bytes": 2293,
+      "sha256": "d27a752e18ef4c38fc9d6922332d236b8df8a4e984fd6acf17e6786db56501a2",
+      "sourceRelativePath": "src/config.mjs",
+      "sourceSha256": "d27a752e18ef4c38fc9d6922332d236b8df8a4e984fd6acf17e6786db56501a2",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "src/llm.mjs",
+      "bytes": 3975,
+      "sha256": "b9a6f5505a75f0566e1389b283a3894b978aa4516612a6923900f40236ec70c8",
+      "sourceRelativePath": "src/llm.mjs",
+      "sourceSha256": "b9a6f5505a75f0566e1389b283a3894b978aa4516612a6923900f40236ec70c8",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "src/server.mjs",
+      "bytes": 6298,
+      "sha256": "df9c1816b6b23136e1dcbbdad289b1099b31c3cfc2224678fc557987cc4e97a9",
+      "sourceRelativePath": "src/server.mjs",
+      "sourceSha256": "df9c1816b6b23136e1dcbbdad289b1099b31c3cfc2224678fc557987cc4e97a9",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "src/session.mjs",
+      "bytes": 12839,
+      "sha256": "322a90c981ac9afec8874be9b42ce53fca316c3be39ba4385a0d58ed443f1f60",
+      "sourceRelativePath": "src/session.mjs",
+      "sourceSha256": "322a90c981ac9afec8874be9b42ce53fca316c3be39ba4385a0d58ed443f1f60",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "src/story.mjs",
+      "bytes": 7457,
+      "sha256": "088ba45f0f9bb923143f0ca3331ed57c5f3a569a609117e243d1bdbcd2be3717",
+      "sourceRelativePath": "src/story.mjs",
+      "sourceSha256": "088ba45f0f9bb923143f0ca3331ed57c5f3a569a609117e243d1bdbcd2be3717",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "src/twilio.mjs",
+      "bytes": 2397,
+      "sha256": "b8cd2d23ff9e3502e92d5db8484939b27ea6539ab87302a05c369a3fb2d4a3d3",
+      "sourceRelativePath": "src/twilio.mjs",
+      "sourceSha256": "b8cd2d23ff9e3502e92d5db8484939b27ea6539ab87302a05c369a3fb2d4a3d3",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "src/websocket.mjs",
+      "bytes": 5273,
+      "sha256": "e208ff45cdac3748e7b092e81f68eb5d63de5f9cd41944d4ae5847b5e9e193c3",
+      "sourceRelativePath": "src/websocket.mjs",
+      "sourceSha256": "e208ff45cdac3748e7b092e81f68eb5d63de5f9cd41944d4ae5847b5e9e193c3",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "test/compatibility.test.mjs",
+      "bytes": 9020,
+      "sha256": "c31f479f05aee999dae3300da53c15ac326798534228da7d418d7ae8c0b0e00f",
+      "sourceRelativePath": "test/compatibility.test.mjs",
+      "sourceSha256": "c31f479f05aee999dae3300da53c15ac326798534228da7d418d7ae8c0b0e00f",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "test/helpers.mjs",
+      "bytes": 3069,
+      "sha256": "f75852cb729baf3f50513b6cd590b7a63aea602ec11479e2d955572b0ff47af3",
+      "sourceRelativePath": "test/helpers.mjs",
+      "sourceSha256": "f75852cb729baf3f50513b6cd590b7a63aea602ec11479e2d955572b0ff47af3",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "test/llm.test.mjs",
+      "bytes": 4617,
+      "sha256": "b046d2d103cc49c14ef094569b73e1f88db0229adf7cba74477783fcf557a4ba",
+      "sourceRelativePath": "test/llm.test.mjs",
+      "sourceSha256": "b046d2d103cc49c14ef094569b73e1f88db0229adf7cba74477783fcf557a4ba",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "test/server.test.mjs",
+      "bytes": 8264,
+      "sha256": "b03fe0c899bbca0a1a3559fbbf40122444de497afc47ab94adde2cbd2e40e9b3",
+      "sourceRelativePath": "test/server.test.mjs",
+      "sourceSha256": "b03fe0c899bbca0a1a3559fbbf40122444de497afc47ab94adde2cbd2e40e9b3",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "test/session.test.mjs",
+      "bytes": 9811,
+      "sha256": "6efa754f3e74166c8046462f964337a51443052c27e687c7d4425965de264dc1",
+      "sourceRelativePath": "test/session.test.mjs",
+      "sourceSha256": "6efa754f3e74166c8046462f964337a51443052c27e687c7d4425965de264dc1",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "test/story.test.mjs",
+      "bytes": 4705,
+      "sha256": "f95a81733838226b498ed212efcd3a14403dc29db68284c0c6a8f84f21dfa663",
+      "sourceRelativePath": "test/story.test.mjs",
+      "sourceSha256": "f95a81733838226b498ed212efcd3a14403dc29db68284c0c6a8f84f21dfa663",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "test/twilio.test.mjs",
+      "bytes": 4789,
+      "sha256": "11b7a2e87657add17a7d82396c9b6d70fe637e11dc4e83282555ab0b0e531e46",
+      "sourceRelativePath": "test/twilio.test.mjs",
+      "sourceSha256": "11b7a2e87657add17a7d82396c9b6d70fe637e11dc4e83282555ab0b0e531e46",
+      "byteIdenticalToSource": true
+    },
+    {
+      "path": "test/websocket.test.mjs",
+      "bytes": 3883,
+      "sha256": "ca54e497d4bb5a2f39e834b6e519ac8ecbd08a934f626df57089c0748229a1be",
+      "sourceRelativePath": "test/websocket.test.mjs",
+      "sourceSha256": "ca54e497d4bb5a2f39e834b6e519ac8ecbd08a934f626df57089c0748229a1be",
+      "byteIdenticalToSource": true
+    }
+  ]
+}

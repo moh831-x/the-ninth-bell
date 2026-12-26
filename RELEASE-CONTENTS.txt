@@ -1,0 +1,40 @@
+The Ninth Bell — local release candidate
+
+Exact file count: 35
+All paths below are relative to this candidate root.
+
+.env.example
+.gitignore
+LICENSE
+README.md
+RELEASE-CONTENTS.txt
+RELEASE-MANIFEST.json
+RELEASE-NOTES.md
+docs/COMPATIBILITY.md
+docs/HANDOFF.md
+docs/PRIVACY.md
+docs/PROTOCOL.md
+docs/VERIFICATION.md
+docs/verification.json
+package.json
+public/app.js
+public/index.html
+public/style.css
+scripts/check.mjs
+scripts/rehearse.mjs
+scripts/verify.mjs
+src/config.mjs
+src/llm.mjs
+src/server.mjs
+src/session.mjs
+src/story.mjs
+src/twilio.mjs
+src/websocket.mjs
+test/compatibility.test.mjs
+test/helpers.mjs
+test/llm.test.mjs
+test/server.test.mjs
+test/session.test.mjs
+test/story.test.mjs
+test/twilio.test.mjs
+test/websocket.test.mjs

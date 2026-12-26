@@ -1,0 +1,28 @@
+{
+  "startedAt": "2026-12-26T04:38:21.958Z",
+  "completedAt": "2026-12-26T04:38:23.937Z",
+  "node": "v24.19.0",
+  "scope": "Fresh candidate only: offline mocks and temporary loopback sockets. No provider APIs, real calls or credentials.",
+  "checks": {
+    "command": "node scripts/check.mjs",
+    "exitCode": 0,
+    "output": "Syntax OK: 19 JavaScript files. Runtime dependencies: 0.\n"
+  },
+  "tests": {
+    "command": "node --test --test-reporter=tap --test-concurrency=1 test/compatibility.test.mjs test/llm.test.mjs test/server.test.mjs test/session.test.mjs test/story.test.mjs test/twilio.test.mjs test/websocket.test.mjs",
+    "exitCode": 0,
+    "tests": 80,
+    "suites": 0,
+    "pass": 80,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0,
+    "duration_ms": 1030.090417
+  },
+  "credentialEnvironmentPassedToTests": false,
+  "rawLogsRetained": false,
+  "liveCallPerformed": false,
+  "realLLMRequestPerformed": false,
+  "deploymentPerformed": false
+}

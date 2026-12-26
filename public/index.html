@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0c1b25">
+  <title>The Ninth Bell · A Lantern mystery</title>
+  <link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header><a class="wordmark" href="/">LANTERN <span>STORIES ON THE LINE</span></a><span class="mode"><i></i> LOCAL REHEARSAL · MOCK LLM</span></header>
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <div class="eyebrow">BELLWETHER LIGHT · 11:47 PM</div>
+      <h1 id="title">The Ninth<br><em>Bell.</em></h1>
+      <p class="dek">A storm. A missing apprentice.<br>A light that should stay dark.</p>
+      <p class="premise">Keep Mara Vale company on the night watch. Follow the clues, choose a bearing, and bring someone home.</p>
+      <div class="illustration" aria-hidden="true">
+        <svg viewBox="0 0 480 300" fill="none">
+          <path class="beam" d="M290 94 475 28v120Z" fill="url(#light)"/>
+          <path d="m0 267 38-8 39 6 48-14 54 6 64-23 59 6 36 19 66 6 76-8v43H0Z" fill="#142c37"/>
+          <path d="m220 252 20-129h53l20 129Z" fill="#91a6a7"/>
+          <path d="m240 123 53 0 2 15h-57Z" fill="#d8d4bd"/>
+          <path d="M237 93h60v30h-60Z" fill="#edba73"/>
+          <path d="M233 93 267 65l34 28Z" fill="#526b73"/>
+          <path d="M245 94v28m21-28v28m22-28v28" stroke="#0c1b25" stroke-width="5"/>
+          <path d="M235 126h65m-66 4h67" stroke="#0c1b25" stroke-width="3"/>
+          <path d="M257 252v-25a10 10 0 0 1 20 0v25" fill="#0c1b25"/>
+          <path d="M261 163h12v18h-12Z" fill="#edba73"/>
+          <path d="m182 254 17-40 31 7-5 33" fill="#354f59"/>
+          <path d="m191 218 12-15 30 13" stroke="#91a6a7" stroke-width="5"/>
+          <path d="m25 284 64-6m18 12 79-8m150-1 100 8M43 234l12-22m32-50 12-22m29 56 12-22m233-13 12-22m20 83 12-22M176 74l12-22m204 7 12-22" stroke="#70888e" stroke-opacity=".4" stroke-width="2"/>
+          <defs><linearGradient id="light"><stop stop-color="#edba73" stop-opacity=".3"/><stop offset="1" stop-color="#edba73" stop-opacity="0"/></linearGradient></defs>
+        </svg>
+        <span>THE NORTH BEAM IS SHUTTERED.</span>
+      </div>
+      <div class="evidence"><div class="eyebrow">YOUR WATCH</div><div class="clues"><span data-clue="logbook">01 / LOGBOOK</span><span data-clue="bell">02 / IRON BELL</span><span data-clue="lens">03 / LENS</span></div><p id="watch">No evidence yet. Listen before you decide.</p></div>
+    </section>
+    <section class="console" aria-label="Keeper's line">
+      <div class="console-head"><div><span class="live-dot"></span><strong>KEEPER’S LINE</strong><span id="connection">Ready when you are</span></div><span class="channel">CH. 09</span></div>
+      <div id="transcript" role="log" aria-live="polite" aria-label="Conversation">
+        <div class="standby"><span class="dial">◌</span><h2>Someone is keeping watch.</h2><p>Start a local text rehearsal of the phone experience. This mode uses a limited keyword mock, with no external services or microphone.</p><button id="start" class="primary">Open the line <span>↗</span></button><p class="small">3–5 minutes · Three clues · Your choice of ending</p></div>
+      </div>
+      <div class="controls">
+        <div id="choices" class="choices" aria-label="Suggested choices"></div>
+        <form id="form"><label class="sr-only" for="utterance">Your words to the keeper</label><input id="utterance" maxlength="1000" placeholder="Tell Mara what you want to do…" autocomplete="off" disabled><button type="submit" aria-label="Send your words" id="send" disabled>↑</button></form>
+        <div class="utility"><button id="interrupt" disabled>Ⅱ Interrupt</button><button id="repeat" disabled>↶ Repeat</button><label><input id="speech" type="checkbox"> Local voice</label><button id="leave" disabled>End watch</button></div>
+        <p class="footnote" id="notice">No call is made. Phone mode uses Twilio ConversationRelay + OpenAI. Local voice is optional and requires a device voice.</p>
+      </div>
+    </section>
+  </main>
+  <footer><span>A VOICE MYSTERY BY LANTERN</span><span>FICTIONAL WATERS. REAL CHOICES.</span></footer>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "lantern-the-ninth-bell",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A voice-first lighthouse mystery for Twilio ConversationRelay",
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "start:env": "node --env-file=.env src/server.mjs",
+    "test": "node --test --test-concurrency=1 test/*.test.mjs",
+    "demo": "node scripts/rehearse.mjs",
+    "check": "node scripts/check.mjs",
+    "verify": "node scripts/verify.mjs"
+  }
+}
